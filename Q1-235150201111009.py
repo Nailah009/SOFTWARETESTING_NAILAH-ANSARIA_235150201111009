@@ -107,7 +107,7 @@ def run_decision_table_tests():
 VALID_TRANSITIONS = {
     ("AVAILABLE", "REQUEST_BOOKING"): "RESERVED",
     ("RESERVED", "START_USE"): "IN_USE",
-    ("IN_USE", "END_USE"): "RELEASED",
+    ("IN_USE", "END_USE"): "COMPLETED",
 }
 
 
